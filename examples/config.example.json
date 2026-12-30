@@ -1,0 +1,10 @@
+{
+  "reader": ["codexbar", "usage", "--provider", "{plan}", "--json"],
+  "check_minutes": 10,
+  "quiet_hours": [22, 8],
+  "plans": {
+    "codex": {"name": "ChatGPT", "target": 95, "hours": 96},
+    "claude": {"name": "Claude", "target": 90, "hours": 168},
+    "grok": {"name": "Grok", "target": 90, "hours": 120}
+  }
+}
